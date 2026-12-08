@@ -1,6 +1,6 @@
 # Margin
 
-A quiet desk beside your AI coding sessions: every git repository and worktree with its changes, Markdown with Mermaid diagrams, and comments on any line, image or screenshot that reach your Claude Code session.
+A quiet desk beside your coding sessions: every git repository and worktree with its changes, Markdown with Mermaid diagrams, and comments on any line, image or screenshot that reach the session working there.
 
 ![Margin: the file tree with +/- per changed file on the left, a Markdown note with a Mermaid diagram on the right](screenshot.png)
 
